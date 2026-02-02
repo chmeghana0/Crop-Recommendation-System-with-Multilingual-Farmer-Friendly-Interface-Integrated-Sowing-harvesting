@@ -43,12 +43,12 @@ Input Parameters
 
 The application requires the following input values from the user.
 
-Nitrogen (N)
-Phosphorus (P)
-Potassium (K)
-Temperature
-Humidity
-pH value
+Nitrogen (N),
+Phosphorus (P),
+Potassium (K),
+Temperature,
+Humidity,
+pH value,
 Rainfall
 
 System Workflow
